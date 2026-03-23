@@ -1,5 +1,8 @@
 ## Hi there 👋
+- 🔥 Check out my ***GeeksforGeeks*** Stats !
 
+  [![GeeksforGeeks Stats](https://gfgstatscard.vercel.app)](https://www.geeksforgeeks.org)
+  <br><hr>
 <!--
 **mayankshaw20/mayankshaw20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
